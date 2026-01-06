@@ -1,0 +1,185 @@
+[
+  {
+    "cptCode": "99213",
+    "description": "Office or other outpatient visit for the evaluation and management of an established patient",
+    "preAuthRequired": true,
+    "approvalProbability": 75,
+    "rejectionReasons": [
+      "Missing clinical documentation",
+      "ICD-10 code mismatch",
+      "Insufficient medical necessity"
+    ],
+    "recommendedFixes": [
+      "Add detailed clinical notes",
+      "Verify ICD-10 code matches procedure",
+      "Include medical necessity statement"
+    ],
+    "icdCompatibility": [
+      { "icd": "E11.9", "compatible": true, "notes": "Type 2 diabetes - compatible" },
+      { "icd": "I10", "compatible": true, "notes": "Hypertension - compatible" },
+      { "icd": "M79.3", "compatible": false, "notes": "Panniculitis - may need additional documentation" }
+    ],
+    "patientDemographics": {
+      "ageRange": "18-65",
+      "gender": "All",
+      "affectsDecision": "Age may affect approval for certain conditions"
+    },
+    "plansNetworks": [
+      { "insurance": "Daman", "network": "In-network", "requiresPreAuth": true },
+      { "insurance": "NextCare", "network": "In-network", "requiresPreAuth": true },
+      { "insurance": "NGI", "network": "In-network", "requiresPreAuth": false }
+    ],
+    "emrNotes": "Patient presents with ongoing hypertension management. BP controlled with current medication.",
+    "prescriptions": ["Amlodipine 5mg", "Lisinopril 10mg"]
+  },
+  {
+    "cptCode": "70450",
+    "description": "CT head without contrast",
+    "preAuthRequired": true,
+    "approvalProbability": 45,
+    "rejectionReasons": [
+      "Missing height/weight for BMI calculation",
+      "No documented neurological symptoms",
+      "Alternative imaging not attempted"
+    ],
+    "recommendedFixes": [
+      "Add patient height and weight",
+      "Document neurological examination findings",
+      "Note why MRI was not considered"
+    ],
+    "icdCompatibility": [
+      { "icd": "R51", "compatible": true, "notes": "Headache - compatible with documentation" },
+      { "icd": "G93.1", "compatible": false, "notes": "Anoxic brain damage - requires detailed justification" },
+      { "icd": "S06.9", "compatible": true, "notes": "Intracranial injury - compatible" }
+    ],
+    "patientDemographics": {
+      "ageRange": "All",
+      "gender": "All",
+      "affectsDecision": "Age and gender affect radiation exposure considerations"
+    },
+    "plansNetworks": [
+      { "insurance": "Daman", "network": "In-network", "requiresPreAuth": true },
+      { "insurance": "NextCare", "network": "In-network", "requiresPreAuth": true },
+      { "insurance": "NGI", "network": "Out-of-network", "requiresPreAuth": true }
+    ],
+    "emrNotes": "Patient reports persistent headaches for 2 weeks. Neurological exam normal. CT requested to rule out intracranial pathology.",
+    "prescriptions": []
+  },
+  {
+    "cptCode": "45378",
+    "description": "Colonoscopy, flexible; diagnostic",
+    "preAuthRequired": true,
+    "approvalProbability": 82,
+    "rejectionReasons": [
+      "Age-based screening criteria not met",
+      "Family history documentation missing"
+    ],
+    "recommendedFixes": [
+      "Document family history of colon cancer",
+      "Include screening guidelines reference",
+      "Add patient age and risk factors"
+    ],
+    "icdCompatibility": [
+      { "icd": "K63.5", "compatible": true, "notes": "Polyp of colon - compatible" },
+      { "icd": "Z12.11", "compatible": true, "notes": "Screening for colon cancer - compatible" },
+      { "icd": "K59.0", "compatible": false, "notes": "Constipation - may need additional justification" }
+    ],
+    "patientDemographics": {
+      "ageRange": "50+",
+      "gender": "All",
+      "affectsDecision": "Age 50+ typically approved for screening"
+    },
+    "plansNetworks": [
+      { "insurance": "Daman", "network": "In-network", "requiresPreAuth": true },
+      { "insurance": "NextCare", "network": "In-network", "requiresPreAuth": true },
+      { "insurance": "NGI", "network": "In-network", "requiresPreAuth": true }
+    ],
+    "emrNotes": "55-year-old patient with positive fecal occult blood test. Family history of colon cancer in father. Screening colonoscopy recommended.",
+    "prescriptions": ["Polyethylene glycol", "Bisacodyl"]
+  },
+  {
+    "cptCode": "29881",
+    "description": "Arthroscopy, knee, surgical; with meniscectomy",
+    "preAuthRequired": true,
+    "approvalProbability": 38,
+    "rejectionReasons": [
+      "Conservative treatment not attempted",
+      "MRI findings not documented",
+      "Physical therapy trial missing"
+    ],
+    "recommendedFixes": [
+      "Document 6 weeks of physical therapy",
+      "Include MRI report",
+      "Note failure of conservative management"
+    ],
+    "icdCompatibility": [
+      { "icd": "M25.561", "compatible": true, "notes": "Pain in right knee - compatible with MRI findings" },
+      { "icd": "M23.301", "compatible": false, "notes": "Derangement of meniscus - needs MRI confirmation" },
+      { "icd": "M17.11", "compatible": true, "notes": "Unilateral osteoarthritis - compatible" }
+    ],
+    "patientDemographics": {
+      "ageRange": "18-65",
+      "gender": "All",
+      "affectsDecision": "Age affects recovery expectations"
+    },
+    "plansNetworks": [
+      { "insurance": "Daman", "network": "In-network", "requiresPreAuth": true },
+      { "insurance": "NextCare", "network": "In-network", "requiresPreAuth": true },
+      { "insurance": "NGI", "network": "In-network", "requiresPreAuth": true }
+    ],
+    "emrNotes": "Patient with persistent right knee pain. MRI shows meniscal tear. Failed conservative treatment including PT and NSAIDs.",
+    "prescriptions": ["Ibuprofen 600mg", "Physical therapy referral"]
+  },
+  {
+    "cptCode": "93000",
+    "description": "Electrocardiogram, routine ECG with at least 12 leads",
+    "preAuthRequired": false,
+    "approvalProbability": 95,
+    "rejectionReasons": [],
+    "recommendedFixes": [],
+    "icdCompatibility": [
+      { "icd": "I10", "compatible": true, "notes": "Hypertension - compatible" },
+      { "icd": "I25.9", "compatible": true, "notes": "Chronic ischemic heart disease - compatible" },
+      { "icd": "R00.0", "compatible": true, "notes": "Tachycardia - compatible" }
+    ],
+    "patientDemographics": {
+      "ageRange": "All",
+      "gender": "All",
+      "affectsDecision": "No demographic restrictions"
+    },
+    "plansNetworks": [
+      { "insurance": "Daman", "network": "In-network", "requiresPreAuth": false },
+      { "insurance": "NextCare", "network": "In-network", "requiresPreAuth": false },
+      { "insurance": "NGI", "network": "In-network", "requiresPreAuth": false }
+    ],
+    "emrNotes": "Routine ECG as part of cardiovascular assessment for hypertension management.",
+    "prescriptions": []
+  },
+  {
+    "cptCode": "80053",
+    "description": "Comprehensive metabolic panel",
+    "preAuthRequired": false,
+    "approvalProbability": 98,
+    "rejectionReasons": [],
+    "recommendedFixes": [],
+    "icdCompatibility": [
+      { "icd": "E11.9", "compatible": true, "notes": "Type 2 diabetes - compatible" },
+      { "icd": "E78.5", "compatible": true, "notes": "Hyperlipidemia - compatible" },
+      { "icd": "N18.9", "compatible": true, "notes": "Chronic kidney disease - compatible" }
+    ],
+    "patientDemographics": {
+      "ageRange": "All",
+      "gender": "All",
+      "affectsDecision": "No demographic restrictions"
+    },
+    "plansNetworks": [
+      { "insurance": "Daman", "network": "In-network", "requiresPreAuth": false },
+      { "insurance": "NextCare", "network": "In-network", "requiresPreAuth": false },
+      { "insurance": "NGI", "network": "In-network", "requiresPreAuth": false }
+    ],
+    "emrNotes": "Routine metabolic panel for diabetes monitoring.",
+    "prescriptions": ["Metformin 500mg"]
+  }
+]
+
+

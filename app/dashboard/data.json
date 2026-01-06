@@ -1,0 +1,50 @@
+{
+  "metrics": {
+    "totalVisitsToday": 247,
+    "preAuthRequired": {
+      "count": 89,
+      "percentage": 36.0
+    },
+    "highRiskServices": {
+      "count": 23,
+      "percentage": 9.3
+    },
+    "fastApprovals": {
+      "count": 156,
+      "percentage": 63.2
+    },
+    "pendingManualReview": 12,
+    "visitsWithMissingData": 18
+  },
+  "probabilityDistribution": [
+    { "range": "0-20%", "count": 8 },
+    { "range": "21-40%", "count": 15 },
+    { "range": "41-60%", "count": 34 },
+    { "range": "61-80%", "count": 78 },
+    { "range": "81-100%", "count": 112 }
+  ],
+  "topCPTs": [
+    { "code": "99213", "description": "Office Visit", "count": 45, "preAuthRequired": true },
+    { "code": "70450", "description": "CT Head", "count": 32, "preAuthRequired": true },
+    { "code": "93000", "description": "EKG", "count": 28, "preAuthRequired": false },
+    { "code": "80053", "description": "Comprehensive Metabolic Panel", "count": 24, "preAuthRequired": false },
+    { "code": "45378", "description": "Colonoscopy", "count": 19, "preAuthRequired": true },
+    { "code": "29881", "description": "Knee Arthroscopy", "count": 15, "preAuthRequired": true },
+    { "code": "99214", "description": "Office Visit Level 4", "count": 12, "preAuthRequired": true }
+  ],
+  "icdCptConflicts": [
+    { "icd": "E11.9", "cpt": "70450", "conflict": "Diabetes diagnosis requires justification for CT Head" },
+    { "icd": "M25.561", "cpt": "29881", "conflict": "Knee pain ICD may need additional documentation for arthroscopy" },
+    { "icd": "K63.5", "cpt": "45378", "conflict": "Polyp of colon requires pre-auth documentation" },
+    { "icd": "I10", "cpt": "99213", "conflict": "Hypertension may need additional clinical notes" }
+  ],
+  "turnaroundTime": [
+    { "date": "2024-01-15", "avgHours": 2.3 },
+    { "date": "2024-01-16", "avgHours": 1.8 },
+    { "date": "2024-01-17", "avgHours": 2.1 },
+    { "date": "2024-01-18", "avgHours": 1.9 },
+    { "date": "2024-01-19", "avgHours": 2.5 },
+    { "date": "2024-01-20", "avgHours": 2.0 },
+    { "date": "2024-01-21", "avgHours": 1.7 }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "visitId": "VIS-2024-001",
+  "patientName": "Ahmed Al-Mansoori",
+  "extractionDate": "2024-01-21T10:35:00Z",
+  "vitals": {
+    "bloodPressure": "130/85",
+    "heartRate": 72,
+    "temperature": "36.8°C",
+    "height": "175 cm",
+    "weight": "82 kg",
+    "bmi": 26.8,
+    "oxygenSaturation": "98%",
+    "respiratoryRate": 16
+  },
+  "icdCodes": [
+    {
+      "code": "I10",
+      "description": "Essential (primary) hypertension",
+      "confidence": 0.95,
+      "source": "Clinical notes"
+    },
+    {
+      "code": "E11.9",
+      "description": "Type 2 diabetes mellitus without complications",
+      "confidence": 0.88,
+      "source": "Lab results + Clinical notes"
+    }
+  ],
+  "cptCodes": [
+    {
+      "code": "99213",
+      "description": "Office or other outpatient visit",
+      "confidence": 0.92,
+      "source": "Billing system"
+    },
+    {
+      "code": "80053",
+      "description": "Comprehensive metabolic panel",
+      "confidence": 0.98,
+      "source": "Lab order"
+    },
+    {
+      "code": "93000",
+      "description": "Electrocardiogram",
+      "confidence": 0.95,
+      "source": "Order entry"
+    }
+  ],
+  "prescriptions": [
+    {
+      "medication": "Amlodipine",
+      "dosage": "5mg",
+      "frequency": "Once daily",
+      "quantity": 30,
+      "instructions": "Take with food",
+      "confidence": 0.97
+    },
+    {
+      "medication": "Metformin",
+      "dosage": "500mg",
+      "frequency": "Twice daily",
+      "quantity": 60,
+      "instructions": "Take with meals",
+      "confidence": 0.96
+    }
+  ],
+  "clinicalNotes": "Patient presents for routine follow-up of hypertension and type 2 diabetes. Blood pressure is well-controlled on current medication. Blood glucose levels have improved. Patient reports good compliance with medications and diet. No new complaints. Physical examination unremarkable. Continue current management. Follow-up in 3 months.",
+  "rawData": {
+    "emrSystem": "Simplex EMR v4.2",
+    "extractionMethod": "API + OCR",
+    "timestamp": "2024-01-21T10:35:00Z",
+    "data": {
+      "patient": {
+        "id": "UHID-12345",
+        "name": "Ahmed Al-Mansoori",
+        "dob": "1985-03-15",
+        "gender": "Male",
+        "emiratesId": "784-1985-1234567-1"
+      },
+      "visit": {
+        "id": "VIS-2024-001",
+        "date": "2024-01-21T10:30:00Z",
+        "department": "Cardiology",
+        "provider": "Dr. Sarah Al-Mazrouei"
+      },
+      "vitals": {
+        "bp_systolic": 130,
+        "bp_diastolic": 85,
+        "hr": 72,
+        "temp_celsius": 36.8,
+        "height_cm": 175,
+        "weight_kg": 82,
+        "spo2": 98,
+        "rr": 16
+      },
+      "diagnoses": [
+        {
+          "icd10": "I10",
+          "description": "Essential hypertension",
+          "primary": true
+        },
+        {
+          "icd10": "E11.9",
+          "description": "Type 2 diabetes",
+          "primary": false
+        }
+      ],
+      "procedures": [
+        {
+          "cpt": "99213",
+          "description": "Office visit",
+          "date": "2024-01-21"
+        },
+        {
+          "cpt": "80053",
+          "description": "CMP",
+          "date": "2024-01-21"
+        },
+        {
+          "cpt": "93000",
+          "description": "EKG",
+          "date": "2024-01-21"
+        }
+      ],
+      "medications": [
+        {
+          "name": "Amlodipine",
+          "strength": "5mg",
+          "sig": "1 tablet once daily with food",
+          "quantity": 30,
+          "refills": 3
+        },
+        {
+          "name": "Metformin",
+          "strength": "500mg",
+          "sig": "1 tablet twice daily with meals",
+          "quantity": 60,
+          "refills": 3
+        }
+      ],
+      "notes": "Patient presents for routine follow-up. BP controlled. BG improved. Continue current management."
+    }
+  }
+}
+
+

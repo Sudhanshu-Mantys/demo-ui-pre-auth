@@ -1,0 +1,255 @@
+{
+  "tpas": [
+    {
+      "name": "Daman",
+      "code": "DAMAN",
+      "preAuthRules": [
+        {
+          "rule": "All surgical procedures require prior authorization",
+          "appliesTo": "CPT codes 10000-69999",
+          "exceptions": ["Minor procedures under local anesthesia"]
+        },
+        {
+          "rule": "Advanced imaging (CT, MRI, PET) requires pre-auth",
+          "appliesTo": "CPT codes 70000-79999",
+          "exceptions": ["Emergency cases"]
+        },
+        {
+          "rule": "Specialty consultations require referral",
+          "appliesTo": "Cardiology, Oncology, Neurology",
+          "exceptions": ["Emergency consultations"]
+        }
+      ],
+      "specialtyExceptions": [
+        {
+          "specialty": "Cardiology",
+          "exception": "EKG and stress tests do not require pre-auth",
+          "cptCodes": ["93000", "93015", "93017"]
+        },
+        {
+          "specialty": "Radiology",
+          "exception": "Chest X-rays do not require pre-auth",
+          "cptCodes": ["71020"]
+        }
+      ],
+      "requiredDocuments": [
+        "Clinical notes",
+        "Lab results (if applicable)",
+        "Previous treatment history",
+        "Medical necessity statement"
+      ],
+      "commonDenialReasons": [
+        "Insufficient medical necessity documentation",
+        "Missing clinical notes",
+        "ICD-10 code mismatch",
+        "Alternative treatment not attempted",
+        "Out-of-network provider"
+      ],
+      "strictCptGroups": [
+        {
+          "group": "Bariatric Surgery",
+          "cptCodes": ["43644", "43645", "43770"],
+          "requirements": "BMI > 40 or BMI > 35 with comorbidities, 6 months supervised diet program"
+        },
+        {
+          "group": "Cosmetic Procedures",
+          "cptCodes": ["19318", "19342", "15823"],
+          "requirements": "Medical necessity documentation, photos"
+        },
+        {
+          "group": "Experimental Procedures",
+          "cptCodes": ["Varies"],
+          "requirements": "Clinical trial documentation, IRB approval"
+        }
+      ]
+    },
+    {
+      "name": "NextCare",
+      "code": "NEXTCARE",
+      "preAuthRules": [
+        {
+          "rule": "All procedures over $500 require prior authorization",
+          "appliesTo": "All CPT codes",
+          "exceptions": ["Preventive care"]
+        },
+        {
+          "rule": "Hospital admissions require pre-auth",
+          "appliesTo": "Inpatient services",
+          "exceptions": ["Emergency admissions"]
+        },
+        {
+          "rule": "Physical therapy requires pre-auth after 10 sessions",
+          "appliesTo": "CPT codes 97110-97140",
+          "exceptions": ["Post-surgical rehabilitation"]
+        }
+      ],
+      "specialtyExceptions": [
+        {
+          "specialty": "Primary Care",
+          "exception": "Routine office visits do not require pre-auth",
+          "cptCodes": ["99211", "99212", "99213"]
+        },
+        {
+          "specialty": "Laboratory",
+          "exception": "Basic lab panels do not require pre-auth",
+          "cptCodes": ["80053", "80061", "85025"]
+        }
+      ],
+      "requiredDocuments": [
+        "Clinical notes",
+        "Treatment plan",
+        "Cost estimate",
+        "Medical necessity statement"
+      ],
+      "commonDenialReasons": [
+        "Cost exceeds threshold without justification",
+        "Treatment plan unclear",
+        "Duplicate services",
+        "Experimental treatment"
+      ],
+      "strictCptGroups": [
+        {
+          "group": "Mental Health",
+          "cptCodes": ["90834", "90837", "90847"],
+          "requirements": "Psychiatric evaluation, treatment plan"
+        },
+        {
+          "group": "Durable Medical Equipment",
+          "cptCodes": ["E0100-E9999"],
+          "requirements": "Prescription, medical necessity, supplier documentation"
+        }
+      ]
+    },
+    {
+      "name": "NGI",
+      "code": "NGI",
+      "preAuthRules": [
+        {
+          "rule": "Surgical procedures require pre-auth",
+          "appliesTo": "CPT codes 10000-69999",
+          "exceptions": ["Minor procedures"]
+        },
+        {
+          "rule": "Advanced diagnostics require pre-auth",
+          "appliesTo": "CT, MRI, PET scans",
+          "exceptions": ["Emergency cases"]
+        }
+      ],
+      "specialtyExceptions": [
+        {
+          "specialty": "All Specialties",
+          "exception": "Preventive care services exempt",
+          "cptCodes": ["99381-99397", "G0438", "G0439"]
+        }
+      ],
+      "requiredDocuments": [
+        "Clinical notes",
+        "Lab/imaging results",
+        "Medical necessity"
+      ],
+      "commonDenialReasons": [
+        "Lack of medical necessity",
+        "Incomplete documentation",
+        "Not medically indicated"
+      ],
+      "strictCptGroups": [
+        {
+          "group": "Transplant Services",
+          "cptCodes": ["32851", "32854", "33945"],
+          "requirements": "Transplant evaluation, donor matching, center approval"
+        }
+      ]
+    },
+    {
+      "name": "Aafiya",
+      "code": "AAFYA",
+      "preAuthRules": [
+        {
+          "rule": "All inpatient procedures require pre-auth",
+          "appliesTo": "Inpatient services",
+          "exceptions": ["Emergency admissions"]
+        },
+        {
+          "rule": "Specialty consultations require referral",
+          "appliesTo": "All specialties except primary care",
+          "exceptions": ["Emergency consultations"]
+        }
+      ],
+      "specialtyExceptions": [
+        {
+          "specialty": "Emergency Medicine",
+          "exception": "Emergency services exempt from pre-auth",
+          "cptCodes": ["99281-99285"]
+        }
+      ],
+      "requiredDocuments": [
+        "Referral letter",
+        "Clinical notes",
+        "Medical necessity",
+        "Previous treatment history"
+      ],
+      "commonDenialReasons": [
+        "Missing referral",
+        "Out-of-network provider",
+        "Insufficient documentation"
+      ],
+      "strictCptGroups": [
+        {
+          "group": "Maternity Services",
+          "cptCodes": ["59400", "59510", "59610"],
+          "requirements": "Prenatal care documentation, delivery plan"
+        }
+      ]
+    },
+    {
+      "name": "Sukoon",
+      "code": "SUKOON",
+      "preAuthRules": [
+        {
+          "rule": "All procedures require pre-auth",
+          "appliesTo": "All CPT codes",
+          "exceptions": ["Preventive care, routine labs"]
+        },
+        {
+          "rule": "Medications over $100 require pre-auth",
+          "appliesTo": "Prescription medications",
+          "exceptions": ["Generic alternatives"]
+        }
+      ],
+      "specialtyExceptions": [
+        {
+          "specialty": "Preventive Care",
+          "exception": "Annual physicals exempt",
+          "cptCodes": ["99381-99397"]
+        }
+      ],
+      "requiredDocuments": [
+        "Clinical notes",
+        "Treatment plan",
+        "Cost breakdown",
+        "Medical necessity",
+        "Alternative treatments considered"
+      ],
+      "commonDenialReasons": [
+        "Generic alternative available",
+        "Cost not justified",
+        "Experimental treatment",
+        "Duplicate service"
+      ],
+      "strictCptGroups": [
+        {
+          "group": "Oncology",
+          "cptCodes": ["96413", "96415", "96417"],
+          "requirements": "Oncology consultation, treatment protocol, staging"
+        },
+        {
+          "group": "Rehabilitation",
+          "cptCodes": ["97110", "97112", "97116"],
+          "requirements": "Therapy evaluation, goals, progress notes"
+        }
+      ]
+    }
+  ]
+}
+
+
