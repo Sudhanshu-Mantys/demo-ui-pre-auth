@@ -8,6 +8,7 @@ import {
   IconDatabase,
   IconFileAi,
   IconFileDescription,
+  IconFileInvoice,
   IconFileWord,
   IconFolder,
   IconHelp,
@@ -49,6 +50,11 @@ const data = {
       title: "Visit Lookup",
       url: "/visits",
       icon: IconSearch,
+    },
+    {
+      title: "Claims Worklist",
+      url: "/claims",
+      icon: IconFileInvoice,
     },
     {
       title: "Service Insights",

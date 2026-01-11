@@ -1,0 +1,978 @@
+[
+  {
+    "id": "CLM-2024-001",
+    "claimNumber": "PRE-2024-0001",
+    "visitId": "VIS-2024-001",
+    "visitDate": "2024-01-21T10:30:00Z",
+    "status": "in_care",
+    "patientName": "Ahmed Al-Mansoori",
+    "emiratesId": "784-1985-1234567-1",
+    "uhid": "UHID-12345",
+    "mobile": "+971-50-123-4567",
+    "dateOfBirth": "1985-03-15",
+    "insurance": "Daman",
+    "tpaName": "Daman - Abu Dhabi",
+    "policyNumber": "POL-123456",
+    "membershipId": "MEM-789012",
+    "department": "Cardiology",
+    "consultingDoctor": "Dr. Sarah Ahmed",
+    "diagnosis": "Acute Myocardial Infarction",
+    "icdCodes": [],
+    "cptCodes": [
+      {
+        "code": "93000",
+        "description": "ECG - Electrocardiogram",
+        "quantity": 1,
+        "amount": 150
+      },
+      {
+        "code": "80053",
+        "description": "Comprehensive Metabolic Panel",
+        "quantity": 1,
+        "amount": 200
+      }
+    ],
+    "totalAmount": 1250,
+    "issues": [
+      {
+        "type": "patient_signature_missing",
+        "severity": "critical",
+        "message": "Patient consent form requires signature"
+      },
+      {
+        "type": "icd_codes_missing",
+        "severity": "critical",
+        "message": "Primary diagnosis code not entered"
+      }
+    ],
+    "approvalProbability": null,
+    "requiredDocuments": [
+      {
+        "name": "Patient Consent Form",
+        "status": "pending"
+      },
+      {
+        "name": "Medical Report",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-21T14:00:00Z"
+      }
+    ],
+    "createdAt": "2024-01-21T11:00:00Z",
+    "updatedAt": "2024-01-21T15:30:00Z"
+  },
+  {
+    "id": "CLM-2024-002",
+    "claimNumber": "PRE-2024-0002",
+    "visitId": "VIS-2024-002",
+    "visitDate": "2024-01-20T14:15:00Z",
+    "status": "in_care",
+    "patientName": "Fatima Hassan",
+    "emiratesId": "784-1990-2345678-2",
+    "uhid": "UHID-12346",
+    "mobile": "+971-55-234-5678",
+    "dateOfBirth": "1990-07-22",
+    "insurance": "NextCare",
+    "tpaName": "NextCare Health",
+    "policyNumber": "POL-234567",
+    "membershipId": "MEM-890123",
+    "department": "Orthopedics",
+    "consultingDoctor": "Dr. Mohammed Ali",
+    "diagnosis": "Fracture of femoral shaft",
+    "icdCodes": [
+      {
+        "code": "S72.301A",
+        "description": "Unspecified fracture of shaft of right femur",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "27506",
+        "description": "Open treatment of femoral shaft fracture",
+        "quantity": 1,
+        "amount": 3500
+      }
+    ],
+    "totalAmount": 4800,
+    "issues": [
+      {
+        "type": "insurance_verification_pending",
+        "severity": "warning",
+        "message": "Insurance coverage verification in progress"
+      },
+      {
+        "type": "medical_records_incomplete",
+        "severity": "warning",
+        "message": "X-ray reports not uploaded"
+      }
+    ],
+    "approvalProbability": null,
+    "requiredDocuments": [
+      {
+        "name": "X-ray Report",
+        "status": "missing"
+      },
+      {
+        "name": "Surgical Plan",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-20T16:00:00Z"
+      }
+    ],
+    "createdAt": "2024-01-20T15:00:00Z",
+    "updatedAt": "2024-01-20T17:45:00Z"
+  },
+  {
+    "id": "CLM-2024-003",
+    "claimNumber": "PRE-2024-0003",
+    "visitId": "VIS-2024-003",
+    "visitDate": "2024-01-19T09:00:00Z",
+    "status": "in_care",
+    "patientName": "Omar Khalid",
+    "emiratesId": "784-1988-3456789-3",
+    "uhid": "UHID-12347",
+    "mobile": "+971-56-345-6789",
+    "dateOfBirth": "1988-11-10",
+    "insurance": "NGI",
+    "tpaName": "National General Insurance",
+    "policyNumber": "POL-345678",
+    "membershipId": "MEM-901234",
+    "department": "Neurology",
+    "consultingDoctor": "Dr. Layla Mahmoud",
+    "diagnosis": "Migraine with aura",
+    "icdCodes": [
+      {
+        "code": "G43.109",
+        "description": "Migraine with aura, not intractable",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [],
+    "totalAmount": 850,
+    "issues": [
+      {
+        "type": "cpt_codes_missing",
+        "severity": "critical",
+        "message": "No CPT codes entered for procedures"
+      },
+      {
+        "type": "patient_signature_missing",
+        "severity": "critical",
+        "message": "Authorization form not signed"
+      }
+    ],
+    "approvalProbability": null,
+    "requiredDocuments": [
+      {
+        "name": "MRI Report",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-19T11:00:00Z"
+      },
+      {
+        "name": "Authorization Form",
+        "status": "pending"
+      }
+    ],
+    "createdAt": "2024-01-19T10:00:00Z",
+    "updatedAt": "2024-01-19T12:30:00Z"
+  },
+  {
+    "id": "CLM-2024-004",
+    "claimNumber": "PRE-2024-0004",
+    "visitId": "VIS-2024-004",
+    "visitDate": "2024-01-18T16:20:00Z",
+    "status": "in_care",
+    "patientName": "Sara Ibrahim",
+    "emiratesId": "784-1995-4567890-4",
+    "uhid": "UHID-12348",
+    "mobile": "+971-52-456-7890",
+    "dateOfBirth": "1995-05-18",
+    "insurance": "Aafiya",
+    "tpaName": "Aafiya Insurance",
+    "policyNumber": "POL-456789",
+    "membershipId": "MEM-012345",
+    "department": "Dermatology",
+    "consultingDoctor": "Dr. Aisha Noor",
+    "diagnosis": "Severe acne",
+    "icdCodes": [
+      {
+        "code": "L70.0",
+        "description": "Acne vulgaris",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "17000",
+        "description": "Destruction of premalignant lesions",
+        "quantity": 1,
+        "amount": 450
+      }
+    ],
+    "totalAmount": 650,
+    "issues": [
+      {
+        "type": "invalid_insurance_card",
+        "severity": "critical",
+        "message": "Insurance card has expired"
+      }
+    ],
+    "approvalProbability": null,
+    "requiredDocuments": [
+      {
+        "name": "Insurance Card",
+        "status": "missing"
+      },
+      {
+        "name": "Clinical Notes",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-18T17:00:00Z"
+      }
+    ],
+    "createdAt": "2024-01-18T17:00:00Z",
+    "updatedAt": "2024-01-18T18:00:00Z"
+  },
+  {
+    "id": "CLM-2024-005",
+    "claimNumber": "PRE-2024-0005",
+    "visitId": "VIS-2024-005",
+    "visitDate": "2024-01-17T11:45:00Z",
+    "status": "in_care",
+    "patientName": "Ali Rahman",
+    "emiratesId": "784-1982-5678901-5",
+    "uhid": "UHID-12349",
+    "mobile": "+971-50-567-8901",
+    "dateOfBirth": "1982-09-25",
+    "insurance": "Sukoon",
+    "tpaName": "Sukoon Insurance",
+    "policyNumber": "POL-567890",
+    "membershipId": "MEM-123456",
+    "department": "Gastroenterology",
+    "consultingDoctor": "Dr. Tariq Hussein",
+    "diagnosis": "Gastroesophageal reflux disease",
+    "icdCodes": [
+      {
+        "code": "K21.9",
+        "description": "Gastroesophageal reflux disease without esophagitis",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "43239",
+        "description": "Upper GI endoscopy with biopsy",
+        "quantity": 1,
+        "amount": 1200
+      }
+    ],
+    "totalAmount": 1500,
+    "issues": [
+      {
+        "type": "prior_auth_expired",
+        "severity": "warning",
+        "message": "Previous authorization expired, new one required"
+      },
+      {
+        "type": "medical_records_incomplete",
+        "severity": "warning",
+        "message": "Lab results pending"
+      }
+    ],
+    "approvalProbability": null,
+    "requiredDocuments": [
+      {
+        "name": "Lab Results",
+        "status": "pending"
+      },
+      {
+        "name": "Endoscopy Report",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-17T13:00:00Z"
+      }
+    ],
+    "createdAt": "2024-01-17T12:00:00Z",
+    "updatedAt": "2024-01-17T14:30:00Z"
+  },
+  {
+    "id": "CLM-2024-006",
+    "claimNumber": "PRE-2024-0006",
+    "visitId": "VIS-2024-006",
+    "visitDate": "2024-01-16T08:30:00Z",
+    "status": "ready_for_submission",
+    "patientName": "Mariam Saeed",
+    "emiratesId": "784-1987-6789012-6",
+    "uhid": "UHID-12350",
+    "mobile": "+971-55-678-9012",
+    "dateOfBirth": "1987-12-03",
+    "insurance": "Daman",
+    "tpaName": "Daman - Abu Dhabi",
+    "policyNumber": "POL-678901",
+    "membershipId": "MEM-234567",
+    "department": "Gynecology",
+    "consultingDoctor": "Dr. Hana Youssef",
+    "diagnosis": "Ovarian cyst",
+    "icdCodes": [
+      {
+        "code": "N83.20",
+        "description": "Unspecified ovarian cysts",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "58662",
+        "description": "Laparoscopy, surgical; with fulguration of oviducts",
+        "quantity": 1,
+        "amount": 2800
+      }
+    ],
+    "totalAmount": 3200,
+    "issues": [],
+    "approvalProbability": {
+      "percentage": 85,
+      "reasoning": "All required documents present, valid insurance, within coverage limits. Minor concern with procedure cost.",
+      "riskFactors": [
+        {
+          "factor": "High-cost procedure",
+          "impact": "medium"
+        }
+      ]
+    },
+    "requiredDocuments": [
+      {
+        "name": "Ultrasound Report",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-16T10:00:00Z"
+      },
+      {
+        "name": "Patient Consent",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-16T10:30:00Z"
+      }
+    ],
+    "createdAt": "2024-01-16T09:00:00Z",
+    "updatedAt": "2024-01-16T11:00:00Z"
+  },
+  {
+    "id": "CLM-2024-007",
+    "claimNumber": "PRE-2024-0007",
+    "visitId": "VIS-2024-007",
+    "visitDate": "2024-01-15T13:00:00Z",
+    "status": "ready_for_submission",
+    "patientName": "Khalid Yousef",
+    "emiratesId": "784-1992-7890123-7",
+    "uhid": "UHID-12351",
+    "mobile": "+971-56-789-0123",
+    "dateOfBirth": "1992-04-14",
+    "insurance": "NextCare",
+    "tpaName": "NextCare Health",
+    "policyNumber": "POL-789012",
+    "membershipId": "MEM-345678",
+    "department": "Ophthalmology",
+    "consultingDoctor": "Dr. Rania Saleh",
+    "diagnosis": "Cataract",
+    "icdCodes": [
+      {
+        "code": "H25.9",
+        "description": "Unspecified age-related cataract",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "66984",
+        "description": "Cataract surgery with IOL insertion",
+        "quantity": 1,
+        "amount": 2500
+      }
+    ],
+    "totalAmount": 2900,
+    "issues": [],
+    "approvalProbability": {
+      "percentage": 92,
+      "reasoning": "Routine procedure with complete documentation. High probability of approval based on coverage history.",
+      "riskFactors": []
+    },
+    "requiredDocuments": [
+      {
+        "name": "Eye Examination Report",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-15T14:00:00Z"
+      },
+      {
+        "name": "Pre-operative Assessment",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-15T14:30:00Z"
+      }
+    ],
+    "createdAt": "2024-01-15T13:30:00Z",
+    "updatedAt": "2024-01-15T15:00:00Z"
+  },
+  {
+    "id": "CLM-2024-008",
+    "claimNumber": "PRE-2024-0008",
+    "visitId": "VIS-2024-008",
+    "visitDate": "2024-01-14T10:15:00Z",
+    "status": "ready_for_submission",
+    "patientName": "Noura Abdullah",
+    "emiratesId": "784-1989-8901234-8",
+    "uhid": "UHID-12352",
+    "mobile": "+971-52-890-1234",
+    "dateOfBirth": "1989-08-20",
+    "insurance": "NGI",
+    "tpaName": "National General Insurance",
+    "policyNumber": "POL-890123",
+    "membershipId": "MEM-456789",
+    "department": "Pulmonology",
+    "consultingDoctor": "Dr. Faisal Nasser",
+    "diagnosis": "Chronic obstructive pulmonary disease",
+    "icdCodes": [
+      {
+        "code": "J44.9",
+        "description": "Chronic obstructive pulmonary disease, unspecified",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "94060",
+        "description": "Bronchodilation responsiveness, spirometry",
+        "quantity": 1,
+        "amount": 350
+      }
+    ],
+    "totalAmount": 550,
+    "issues": [],
+    "approvalProbability": {
+      "percentage": 68,
+      "reasoning": "Documentation complete but patient has pre-existing conditions that may require additional review.",
+      "riskFactors": [
+        {
+          "factor": "Pre-existing condition",
+          "impact": "high"
+        },
+        {
+          "factor": "Multiple prior claims",
+          "impact": "medium"
+        }
+      ]
+    },
+    "requiredDocuments": [
+      {
+        "name": "Pulmonary Function Test",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-14T11:00:00Z"
+      },
+      {
+        "name": "Medical History",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-14T11:30:00Z"
+      }
+    ],
+    "createdAt": "2024-01-14T10:30:00Z",
+    "updatedAt": "2024-01-14T12:00:00Z"
+  },
+  {
+    "id": "CLM-2024-009",
+    "claimNumber": "PRE-2024-0009",
+    "visitId": "VIS-2024-009",
+    "visitDate": "2024-01-13T15:45:00Z",
+    "status": "ready_for_submission",
+    "patientName": "Hassan Mahmoud",
+    "emiratesId": "784-1991-9012345-9",
+    "uhid": "UHID-12353",
+    "mobile": "+971-50-901-2345",
+    "dateOfBirth": "1991-02-28",
+    "insurance": "Aafiya",
+    "tpaName": "Aafiya Insurance",
+    "policyNumber": "POL-901234",
+    "membershipId": "MEM-567890",
+    "department": "Urology",
+    "consultingDoctor": "Dr. Omar Zaki",
+    "diagnosis": "Kidney stones",
+    "icdCodes": [
+      {
+        "code": "N20.0",
+        "description": "Calculus of kidney",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "50590",
+        "description": "Lithotripsy, extracorporeal shock wave",
+        "quantity": 1,
+        "amount": 3200
+      }
+    ],
+    "totalAmount": 3600,
+    "issues": [],
+    "approvalProbability": {
+      "percentage": 78,
+      "reasoning": "Standard procedure with complete documentation. Some concern about treatment alternatives.",
+      "riskFactors": [
+        {
+          "factor": "Alternative treatments available",
+          "impact": "low"
+        }
+      ]
+    },
+    "requiredDocuments": [
+      {
+        "name": "CT Scan Report",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-13T16:30:00Z"
+      },
+      {
+        "name": "Treatment Plan",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-13T17:00:00Z"
+      }
+    ],
+    "createdAt": "2024-01-13T16:00:00Z",
+    "updatedAt": "2024-01-13T17:30:00Z"
+  },
+  {
+    "id": "CLM-2024-010",
+    "claimNumber": "PRE-2024-0010",
+    "visitId": "VIS-2024-010",
+    "visitDate": "2024-01-12T09:30:00Z",
+    "status": "waiting_for_approval",
+    "patientName": "Layla Ahmed",
+    "emiratesId": "784-1986-0123456-0",
+    "uhid": "UHID-12354",
+    "mobile": "+971-55-012-3456",
+    "dateOfBirth": "1986-06-12",
+    "insurance": "Sukoon",
+    "tpaName": "Sukoon Insurance",
+    "policyNumber": "POL-012345",
+    "membershipId": "MEM-678901",
+    "department": "Endocrinology",
+    "consultingDoctor": "Dr. Yara Khalil",
+    "diagnosis": "Type 2 diabetes mellitus",
+    "icdCodes": [
+      {
+        "code": "E11.9",
+        "description": "Type 2 diabetes mellitus without complications",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "95250",
+        "description": "Continuous glucose monitoring system",
+        "quantity": 1,
+        "amount": 800
+      }
+    ],
+    "totalAmount": 1100,
+    "submissionDate": "2024-01-12T11:00:00Z",
+    "issues": [],
+    "approvalProbability": {
+      "percentage": 82,
+      "reasoning": "All documentation submitted. Awaiting TPA review.",
+      "riskFactors": []
+    },
+    "requiredDocuments": [
+      {
+        "name": "Lab Results",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-12T10:00:00Z"
+      },
+      {
+        "name": "Prescription",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-12T10:30:00Z"
+      }
+    ],
+    "createdAt": "2024-01-12T10:00:00Z",
+    "updatedAt": "2024-01-12T11:00:00Z"
+  },
+  {
+    "id": "CLM-2024-011",
+    "claimNumber": "PRE-2024-0011",
+    "visitId": "VIS-2024-011",
+    "visitDate": "2024-01-11T14:20:00Z",
+    "status": "waiting_for_approval",
+    "patientName": "Rashid Sultan",
+    "emiratesId": "784-1984-1234567-1",
+    "uhid": "UHID-12355",
+    "mobile": "+971-56-123-4567",
+    "dateOfBirth": "1984-10-05",
+    "insurance": "Daman",
+    "tpaName": "Daman - Abu Dhabi",
+    "policyNumber": "POL-123457",
+    "membershipId": "MEM-789013",
+    "department": "Rheumatology",
+    "consultingDoctor": "Dr. Amina Farooq",
+    "diagnosis": "Rheumatoid arthritis",
+    "icdCodes": [
+      {
+        "code": "M06.9",
+        "description": "Rheumatoid arthritis, unspecified",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "20610",
+        "description": "Arthrocentesis, major joint",
+        "quantity": 1,
+        "amount": 450
+      }
+    ],
+    "totalAmount": 650,
+    "submissionDate": "2024-01-11T16:00:00Z",
+    "issues": [],
+    "approvalProbability": {
+      "percentage": 75,
+      "reasoning": "Standard procedure, awaiting TPA confirmation.",
+      "riskFactors": [
+        {
+          "factor": "Chronic condition management",
+          "impact": "low"
+        }
+      ]
+    },
+    "requiredDocuments": [
+      {
+        "name": "Joint X-ray",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-11T15:00:00Z"
+      },
+      {
+        "name": "Treatment History",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-11T15:30:00Z"
+      }
+    ],
+    "createdAt": "2024-01-11T14:30:00Z",
+    "updatedAt": "2024-01-11T16:00:00Z"
+  },
+  {
+    "id": "CLM-2024-012",
+    "claimNumber": "PRE-2024-0012",
+    "visitId": "VIS-2024-012",
+    "visitDate": "2024-01-10T11:00:00Z",
+    "status": "waiting_for_approval",
+    "patientName": "Amira Nasser",
+    "emiratesId": "784-1993-2345678-2",
+    "uhid": "UHID-12356",
+    "mobile": "+971-52-234-5678",
+    "dateOfBirth": "1993-03-30",
+    "insurance": "NextCare",
+    "tpaName": "NextCare Health",
+    "policyNumber": "POL-234568",
+    "membershipId": "MEM-890124",
+    "department": "Pediatrics",
+    "consultingDoctor": "Dr. Salma Rashid",
+    "diagnosis": "Bronchiolitis",
+    "icdCodes": [
+      {
+        "code": "J21.9",
+        "description": "Acute bronchiolitis, unspecified",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "94640",
+        "description": "Nebulizer treatment",
+        "quantity": 2,
+        "amount": 300
+      }
+    ],
+    "totalAmount": 500,
+    "submissionDate": "2024-01-10T13:00:00Z",
+    "issues": [],
+    "approvalProbability": {
+      "percentage": 88,
+      "reasoning": "Routine pediatric care, high approval probability.",
+      "riskFactors": []
+    },
+    "requiredDocuments": [
+      {
+        "name": "Clinical Notes",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-10T12:00:00Z"
+      },
+      {
+        "name": "Prescription",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-10T12:30:00Z"
+      }
+    ],
+    "createdAt": "2024-01-10T11:30:00Z",
+    "updatedAt": "2024-01-10T13:00:00Z"
+  },
+  {
+    "id": "CLM-2024-013",
+    "claimNumber": "PRE-2024-0013",
+    "visitId": "VIS-2024-013",
+    "visitDate": "2024-01-09T16:00:00Z",
+    "status": "waiting_for_approval",
+    "patientName": "Tariq Jaber",
+    "emiratesId": "784-1987-3456789-3",
+    "uhid": "UHID-12357",
+    "mobile": "+971-50-345-6789",
+    "dateOfBirth": "1987-07-18",
+    "insurance": "NGI",
+    "tpaName": "National General Insurance",
+    "policyNumber": "POL-345679",
+    "membershipId": "MEM-901235",
+    "department": "ENT",
+    "consultingDoctor": "Dr. Khalid Mustafa",
+    "diagnosis": "Chronic sinusitis",
+    "icdCodes": [
+      {
+        "code": "J32.9",
+        "description": "Chronic sinusitis, unspecified",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "31231",
+        "description": "Nasal endoscopy, diagnostic",
+        "quantity": 1,
+        "amount": 600
+      }
+    ],
+    "totalAmount": 800,
+    "submissionDate": "2024-01-09T17:30:00Z",
+    "issues": [],
+    "approvalProbability": {
+      "percentage": 79,
+      "reasoning": "Standard diagnostic procedure pending TPA review.",
+      "riskFactors": []
+    },
+    "requiredDocuments": [
+      {
+        "name": "CT Scan Report",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-09T16:45:00Z"
+      },
+      {
+        "name": "Medical Notes",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-09T17:00:00Z"
+      }
+    ],
+    "createdAt": "2024-01-09T16:30:00Z",
+    "updatedAt": "2024-01-09T17:30:00Z"
+  },
+  {
+    "id": "CLM-2024-014",
+    "claimNumber": "PRE-2024-0014",
+    "visitId": "VIS-2024-014",
+    "visitDate": "2024-01-08T10:00:00Z",
+    "status": "approved",
+    "patientName": "Huda Karim",
+    "emiratesId": "784-1990-4567890-4",
+    "uhid": "UHID-12358",
+    "mobile": "+971-55-456-7890",
+    "dateOfBirth": "1990-11-25",
+    "insurance": "Aafiya",
+    "tpaName": "Aafiya Insurance",
+    "policyNumber": "POL-456790",
+    "membershipId": "MEM-012346",
+    "department": "General Surgery",
+    "consultingDoctor": "Dr. Ibrahim Saeed",
+    "diagnosis": "Appendicitis",
+    "icdCodes": [
+      {
+        "code": "K35.80",
+        "description": "Unspecified acute appendicitis",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "44970",
+        "description": "Laparoscopic appendectomy",
+        "quantity": 1,
+        "amount": 3000
+      }
+    ],
+    "totalAmount": 3500,
+    "approvedAmount": 3400,
+    "submissionDate": "2024-01-08T12:00:00Z",
+    "approvalDate": "2024-01-08T18:00:00Z",
+    "issues": [],
+    "approvalProbability": null,
+    "requiredDocuments": [
+      {
+        "name": "Ultrasound Report",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-08T11:00:00Z"
+      },
+      {
+        "name": "Surgical Report",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-08T11:30:00Z"
+      }
+    ],
+    "createdAt": "2024-01-08T10:30:00Z",
+    "updatedAt": "2024-01-08T18:00:00Z",
+    "notes": "Approved with minor adjustment in amount."
+  },
+  {
+    "id": "CLM-2024-015",
+    "claimNumber": "PRE-2024-0015",
+    "visitId": "VIS-2024-015",
+    "visitDate": "2024-01-07T14:30:00Z",
+    "status": "approved",
+    "patientName": "Saif Ali",
+    "emiratesId": "784-1985-5678901-5",
+    "uhid": "UHID-12359",
+    "mobile": "+971-56-567-8901",
+    "dateOfBirth": "1985-04-08",
+    "insurance": "Sukoon",
+    "tpaName": "Sukoon Insurance",
+    "policyNumber": "POL-567891",
+    "membershipId": "MEM-123457",
+    "department": "Cardiology",
+    "consultingDoctor": "Dr. Nadia Omar",
+    "diagnosis": "Coronary artery disease",
+    "icdCodes": [
+      {
+        "code": "I25.10",
+        "description": "Atherosclerotic heart disease of native coronary artery",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "93458",
+        "description": "Catheter placement in coronary artery(s)",
+        "quantity": 1,
+        "amount": 4500
+      }
+    ],
+    "totalAmount": 5200,
+    "approvedAmount": 5200,
+    "submissionDate": "2024-01-07T16:00:00Z",
+    "approvalDate": "2024-01-07T22:00:00Z",
+    "issues": [],
+    "approvalProbability": null,
+    "requiredDocuments": [
+      {
+        "name": "ECG Report",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-07T15:00:00Z"
+      },
+      {
+        "name": "Angiogram Results",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-07T15:30:00Z"
+      }
+    ],
+    "createdAt": "2024-01-07T15:00:00Z",
+    "updatedAt": "2024-01-07T22:00:00Z",
+    "notes": "Fully approved - urgent case."
+  },
+  {
+    "id": "CLM-2024-016",
+    "claimNumber": "PRE-2024-0016",
+    "visitId": "VIS-2024-016",
+    "visitDate": "2024-01-06T09:15:00Z",
+    "status": "approved",
+    "patientName": "Zainab Fahad",
+    "emiratesId": "784-1992-6789012-6",
+    "uhid": "UHID-12360",
+    "mobile": "+971-52-678-9012",
+    "dateOfBirth": "1992-09-14",
+    "insurance": "Daman",
+    "tpaName": "Daman - Abu Dhabi",
+    "policyNumber": "POL-678902",
+    "membershipId": "MEM-234568",
+    "department": "Obstetrics",
+    "consultingDoctor": "Dr. Leila Mansour",
+    "diagnosis": "Normal pregnancy",
+    "icdCodes": [
+      {
+        "code": "Z34.90",
+        "description": "Encounter for supervision of normal pregnancy",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "76805",
+        "description": "Ultrasound, pregnant uterus",
+        "quantity": 1,
+        "amount": 350
+      }
+    ],
+    "totalAmount": 450,
+    "approvedAmount": 450,
+    "submissionDate": "2024-01-06T11:00:00Z",
+    "approvalDate": "2024-01-06T15:00:00Z",
+    "issues": [],
+    "approvalProbability": null,
+    "requiredDocuments": [
+      {
+        "name": "Prenatal Records",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-06T10:30:00Z"
+      }
+    ],
+    "createdAt": "2024-01-06T10:00:00Z",
+    "updatedAt": "2024-01-06T15:00:00Z",
+    "notes": "Routine prenatal care approved."
+  },
+  {
+    "id": "CLM-2024-017",
+    "claimNumber": "PRE-2024-0017",
+    "visitId": "VIS-2024-017",
+    "visitDate": "2024-01-05T13:45:00Z",
+    "status": "approved",
+    "patientName": "Yousef Hassan",
+    "emiratesId": "784-1988-7890123-7",
+    "uhid": "UHID-12361",
+    "mobile": "+971-50-789-0123",
+    "dateOfBirth": "1988-01-22",
+    "insurance": "NextCare",
+    "tpaName": "NextCare Health",
+    "policyNumber": "POL-789013",
+    "membershipId": "MEM-345679",
+    "department": "Orthopedics",
+    "consultingDoctor": "Dr. Adel Zayed",
+    "diagnosis": "Knee ligament injury",
+    "icdCodes": [
+      {
+        "code": "S83.509A",
+        "description": "Sprain of unspecified cruciate ligament of unspecified knee",
+        "isPrimary": true
+      }
+    ],
+    "cptCodes": [
+      {
+        "code": "29881",
+        "description": "Arthroscopy, knee, surgical; with meniscectomy",
+        "quantity": 1,
+        "amount": 2700
+      }
+    ],
+    "totalAmount": 3100,
+    "approvedAmount": 3000,
+    "submissionDate": "2024-01-05T15:00:00Z",
+    "approvalDate": "2024-01-05T20:00:00Z",
+    "issues": [],
+    "approvalProbability": null,
+    "requiredDocuments": [
+      {
+        "name": "MRI Report",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-05T14:30:00Z"
+      },
+      {
+        "name": "Physical Therapy Notes",
+        "status": "uploaded",
+        "uploadedDate": "2024-01-05T14:45:00Z"
+      }
+    ],
+    "createdAt": "2024-01-05T14:00:00Z",
+    "updatedAt": "2024-01-05T20:00:00Z",
+    "notes": "Approved with slight reduction due to network rates."
+  }
+]
